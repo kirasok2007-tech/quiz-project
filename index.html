@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Викторина</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="quiz-container">
+        <h2>Викторина</h2>
+        
+        <div id="progress-container">
+            <div id="progress-bar"></div>
+        </div>
+
+        <h3 id="question-text">Текст вопроса будет здесь</h3>
+        <div id="answers-container">
+            </div>
+    </div>
+
+    <div id="result-container" style="display: none;">
+        <h2>Результаты</h2>
+        <p>Вы набрали <span id="score"></span> из <span id="total"></span> баллов!</p>
+        <button id="restart-btn" onclick="restartQuiz()">Начать заново</button>
+    </div>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>
